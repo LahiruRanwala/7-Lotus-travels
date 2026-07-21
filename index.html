@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seven Lotus Travels (Pvt) Ltd | Premium Sri Lanka Guiding & Transport</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for beautiful icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        lotus: {
+                            light: '#FF8DA1',
+                            DEFAULT: '#D91E5B', // Warm elegant pink/crimson
+                            dark: '#A60F3D',
+                        },
+                        marigold: {
+                            light: '#FFE082',
+                            DEFAULT: '#FFB300', // Sunshine yellow/gold
+                            dark: '#FF8F00',
+                        },
+                        jungle: {
+                            light: '#4DB6AC',
+                            DEFAULT: '#00796B', // Deep cultural teal/green
+                            dark: '#004D40',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Custom scrollbar to match the theme */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D91E5B;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #A60F3D;
+        }
+    </style>
+</head>
+<body class="font-sans bg-slate-50 text-slate-800 selection:bg-lotus selection:text-white overflow-x-hidden">
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-rose-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Logo -->
+                <a href="#home" class="flex items-center space-x-3 group">
+                    <div class="w-10 h-10 rounded-full bg-lotus flex items-center justify-center text-white font-serif text-xl font-bold shadow-md shadow-rose-200 group-hover:scale-110 transition-transform duration-300">
+                        🪷
+                    </div>
+                    <div>
+                        <span class="block text-lg font-extrabold tracking-wider text-slate-900 group-hover:text-lotus transition-colors duration-300">
+                            SEVEN LOTUS
+                        </span>
+                        <span class="block text-[10px] font-bold tracking-widest text-jungle uppercase -mt-1">
+                            TRAVELS (PVT) LTD
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-sm font-semibold text-slate-600 hover:text-lotus transition-colors duration-200">Home</a>
+                    <a href="#packages" class="text-sm font-semibold text-slate-600 hover:text-lotus transition-colors duration-200">Tour Packages</a>
+                    <a href="#fleet" class="text-sm font-semibold text-slate-600 hover:text-lotus transition-colors duration-200">Our Fleet</a>
+                    <a href="#customizer" class="text-sm font-semibold text-slate-600 hover:text-lotus transition-colors duration-200">Trip Planner</a>
+                </nav>
+
+                <!-- Contact & CTA -->
+                <div class="hidden lg:flex items-center space-x-4">
+                    <a href="https://wa.me/94777123456" target="_blank" class="flex items-center space-x-2 text-emerald-600 font-bold text-sm bg-emerald-50 px-4 py-2 rounded-full border border-emerald-100 hover:bg-emerald-100 transition-colors duration-200">
+                        <i class="fab fa-whatsapp text-lg"></i>
+                        <span>+94 77 712 3456</span>
+                    </a>
+                    <a href="#customizer" class="bg-gradient-to-r from-lotus to-rose-600 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-lg shadow-rose-200 hover:shadow-xl hover:shadow-rose-300 hover:-translate-y-0.5 transition-all duration-200">
+                        Plan My Trip
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button type="button" onclick="toggleMobileMenu()" class="text-slate-600 hover:text-lotus focus:outline-none p-2 rounded-lg hover:bg-rose-50 transition-colors duration-200" aria-label="Toggle menu">
+                        <i id="menu-icon" class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-rose-50 transition-all duration-300">
+            <div class="px-4 pt-2 pb-6 space-y-3 shadow-inner">
+                <a href="#home" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-base font-semibold text-slate-700 hover:bg-rose-50 hover:text-lotus transition-all">Home Base</a>
+                <a href="#packages" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-base font-semibold text-slate-700 hover:bg-rose-50 hover:text-lotus transition-all">Tour Packages</a>
+                <a href="#fleet" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-base font-semibold text-slate-700 hover:bg-rose-50 hover:text-lotus transition-all">Our Fleet</a>
+                <a href="#customizer" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-base font-semibold text-slate-700 hover:bg-rose-50 hover:text-lotus transition-all">Trip Planner</a>
+                
+                <div class="pt-4 border-t border-slate-100 flex flex-col space-y-3">
+                    <a href="https://wa.me/94777123456" target="_blank" class="flex items-center justify-center space-x-2 text-emerald-600 font-bold bg-emerald-50 py-3 rounded-xl border border-emerald-100">
+                        <i class="fab fa-whatsapp text-xl"></i>
+                        <span>WhatsApp Chat</span>
+                    </a>
+                    <a href="#customizer" onclick="toggleMobileMenu()" class="w-full text-center bg-gradient-to-r from-lotus to-rose-600 text-white font-bold py-3 rounded-xl shadow-lg">
+                        Plan Custom Journey
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="relative min-h-[95vh] flex items-center justify-center bg-slate-950 overflow-hidden">
+        <!-- Background Image with zoom effect -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1546708973-b339540b5162?auto=format&fit=crop&w=1920&q=80" 
+                 alt="Sri Lankan Tea Hills & Architecture" 
+                 class="w-full h-full object-cover opacity-55 scale-105 animate-[pulse_12s_infinite_alternate]">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-900/60 to-slate-950/40"></div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-20">
+            
+            <!-- Badges -->
+            <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs font-bold bg-marigold text-slate-950 uppercase tracking-widest mb-6 shadow-lg shadow-amber-500/20">
+                <i class="fa-solid fa-crown"></i> Premium Sri Lankan Guided Journeys
+            </span>
+
+            <!-- Main Heading -->
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-serif font-bold text-white leading-tight mb-6">
+                Explore <span class="text-transparent bg-clip-text bg-gradient-to-r from-lotus-light via-marigold to-lotus">Sri Lanka</span> Without Limits
+            </h1>
+
+            <!-- Subheading -->
+            <p class="text-lg sm:text-xl text-slate-200 max-w-3xl mx-auto mb-10 font-light leading-relaxed">
+                From legendary ancient rock fortresses and tea gardens to wilderness safaris and sun-kissed beaches. Choose our masterfully crafted packages or customize your complete private itinerary.
+            </p>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="#packages" class="w-full sm:w-auto px-8 py-4 bg-white text-slate-900 font-bold rounded-full shadow-lg hover:bg-slate-100 hover:scale-105 hover:shadow-xl transition-all duration-300">
+                    <i class="fa-solid fa-map-location-dot mr-2 text-lotus"></i> View Curated Packages
+                </a>
+                <a href="#customizer" class="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-lotus to-rose-600 text-white font-bold rounded-full shadow-lg shadow-rose-900/30 hover:shadow-xl hover:shadow-rose-600/40 hover:scale-105 transition-all duration-300">
+                    <i class="fa-solid fa-wand-magic-sparkles mr-2 text-marigold"></i> Custom Trip Planner
+                </a>
+            </div>
+
+            <!-- Trust Badges -->
+            <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-6 pt-10 border-t border-white/10 text-slate-300">
+                <div class="flex flex-col items-center">
+                    <span class="text-3xl text-marigold mb-2"><i class="fa-solid fa-shield-halved"></i></span>
+                    <span class="text-xs font-bold uppercase tracking-wider">SLTDA Registered</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <span class="text-3xl text-lotus mb-2"><i class="fa-solid fa-face-smile"></i></span>
+                    <span class="text-xs font-bold uppercase tracking-wider">100% Custom Tailored</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <span class="text-3xl text-emerald-400 mb-2"><i class="fa-solid fa-car-side"></i></span>
+                    <span class="text-xs font-bold uppercase tracking-wider">Luxury Modern Fleet</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <span class="text-3xl text-amber-400 mb-2"><i class="fa-solid fa-certificate"></i></span>
+                    <span class="text-xs font-bold uppercase tracking-wider">Elite Tour Guides</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Wave Divider -->
+        <div class="absolute bottom-0 left-0 right-0 w-full overflow-hidden leading-[0]">
+            <svg class="relative block w-full h-[60px]" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V27.35C25,37,56.26,47.16,91.31,52,143.52,59.3,193.3,55.19,242.6,52.05A272.31,272.31,0,0,1,321.39,56.44Z" class="fill-slate-50"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- CURATED PACKAGES SECTION -->
+    <section id="packages" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="text-lotus font-bold text-sm uppercase tracking-widest bg-rose-50 px-4 py-2 rounded-full">Our Best-Selling Routes</span>
+            <h2 class="text-3xl sm:text-5xl font-serif font-bold text-slate-900 mt-4 mb-4">Handcrafted Experiences</h2>
+            <p class="text-slate-600 text-lg">
+                Explore our signature packages covering the diverse wonders of the teardrop island. Each itinerary is fully modifiable to suit your pacing and interest.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <!-- Package 1: Cultural & Tea Hills -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border border-slate-100 flex flex-col h-full">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1546708973-b339540b5162?auto=format&fit=crop&w=600&q=80" 
+                         alt="Cultural Triangle Sigiriya" 
+                         class="w-full h-full object-cover">
+                    <span class="absolute top-4 left-4 bg-marigold text-slate-950 text-xs font-bold uppercase tracking-widest px-3.5 py-1.5 rounded-full shadow-md">
+                        6 Days / 5 Nights
+                    </span>
+                    <span class="absolute top-4 right-4 bg-slate-900/80 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1.5 rounded-full">
+                        Heritage & Nature
+                    </span>
+                </div>
+                <div class="p-8 flex-grow flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="text-2xl font-serif font-bold text-slate-900">Cultural & Tea Hills Trail</h3>
+                        </div>
+                        <p class="text-slate-500 text-sm mb-6">Journey through the ancient royal capital, scale the iconic lion fortress, and winding up into mist-covered estate valleys.</p>
+                        
+                        <!-- Route landmarks -->
+                        <div class="space-y-3 mb-8 border-b border-slate-100 pb-6">
+                            <div class="flex items-center gap-2 text-xs font-bold text-slate-400 uppercase tracking-wider">Included Stops</div>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1 rounded-full font-medium">🏰 Sigiriya</span>
+                                <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1 rounded-full font-medium">🛕 Kandy</span>
+                                <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1 rounded-full font-medium">🍵 Nuwara Eliya</span>
+                                <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1 rounded-full font-medium">🪷 Ramboda Falls</span>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-2.5 mb-8">
+                            <li class="flex items-center gap-3 text-slate-700 text-sm">
+                                <span class="text-emerald-500 text-xs"><i class="fa-solid fa-circle-check"></i></span>
+                                Private Sedan Car with Driver/Guide
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-700 text-sm">
+                                <span class="text-emerald-500 text-xs"><i class="fa-solid fa-circle-check"></i></span>
+                                Authentic Tea Factory Tasting Session
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-700 text-sm">
+                                <span class="text-emerald-500 text-xs"><i class="fa-solid fa-circle-check"></i></span>
+                                Sigiriya Rock Fortress Entry Assistance
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <button onclick="prefillPackage('6 Days', ['Sigiriya', 'Kandy', 'Nuwara Eliya'])" class="w-full bg-slate-950 text-white hover:bg-lotus hover:text-white font-bold py-4 rounded-2xl transition-all duration-300 flex items-center justify-center gap-2">
+                        <span>Book & Customize</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Package 2: Wild Safari & Coast -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border-2 border-lotus/20 relative flex flex-col h-full">
+                <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-gradient-to-r from-lotus to-rose-600 text-white text-[10px] font-extrabold tracking-widest px-4 py-1.5 rounded-full shadow-lg uppercase z-10">
+                    Top Recommended
+                </span>
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1581888227599-779811939961?auto=format&fit=crop&w=600&q=80" 
+                         alt="Yala Wildlife leopard" 
+                         class="w-full h-full object-cover">
+                    <span class="absolute top-4 left-4 bg-marigold text-slate-950 text-xs font-bold uppercase tracking-widest px-3.5 py-1.5 rounded-full shadow-md">
+                        5 Days / 4 Nights
+                    </span>
+                    <span class="absolute top-4 right-4 bg-slate-900/80 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1.5 rounded-full">
+                        Wildlife & Golden Beaches
+                    </span>
+                </div>
+                <div class="p-8 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-2xl font-serif font-bold text-slate-900">Wild Safari & Coastal Escape</h3>
+                        <p class="text-slate-500 text-sm mb-6">Observe majestic leopards roaming free in Yala and stroll the magnificent colonial architecture of historic Galle Fort.</p>
+                        
+                        <!-- Route landmarks -->
+                        <div class="space-y-3 mb-8 border-b border-slate-100 pb-6">
+                            <div class="flex items-center gap-2 text-xs font-bold text-slate-400 uppercase tracking-wider">Included Stops</div>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1 rounded-full font-medium">🐆 Yala Safari</span>
+                                <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1 rounded-full font-medium">🧱 Galle Fort</span>
+                                <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1 rounded-full font-medium">🏖️ Mirissa Beach</span>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-2.5 mb-8">
+                            <li class="flex items-center gap-3 text-slate-700 text-sm">
+                                <span class="text-emerald-500 text-xs"><i class="fa-solid fa-circle-check"></i></span>
+                                4x4 Private Jeep Safari in Yala
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-700 text-sm">
+                                <span class="text-emerald-500 text-xs"><i class="fa-solid fa-circle-check"></i></span>
+                                Coastal Scenic Highway Transfers
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-700 text-sm">
+                                <span class="text-emerald-500 text-xs"><i class="fa-solid fa-circle-check"></i></span>
+                                Whale Watching cruise options in Mirissa
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <button onclick="prefillPackage('1-7 Days', ['Yala National Park', 'Galle', 'Mirissa'])" class="w-full bg-gradient-to-r from-lotus to-rose-600 hover:from-rose-600 hover:to-lotus text-white font-bold py-4 rounded-2xl shadow-md hover:shadow-lg transition-all duration-300 flex items-center justify-center gap-2">
+                        <span>Book & Customize</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Package 3: Ultimate Island Wonders -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border border-slate-100 flex flex-col h-full">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=600&q=80" 
+                         alt="Nine Arch Bridge Ella" 
+                         class="w-full h-full object-cover">
+                    <span class="absolute top-4 left-4 bg-marigold text-slate-950 text-xs font-bold uppercase tracking-widest px-3.5 py-1.5 rounded-full shadow-md">
+                        14 Days / 13 Nights
+                    </span>
+                    <span class="absolute top-4 right-4 bg-slate-900/80 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1.5 rounded-full">
+                        The Comprehensive Tour
+                    </span>
+                </div>
+                <div class="p-8 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-2xl font-serif font-bold text-slate-900">Grand Island Wonders</h3>
+                        <p class="text-slate-500 text-sm mb-6">Our ultimate epic route. Live the iconic blue train ride to Ella, explore the deep wild, and rest on pristine sand coasts.</p>
+                        
+                        <!-- Route landmarks -->
+                        <div class="space-y-3 mb-8 border-b border-slate-100 pb-6">
+                            <div class="flex items-center gap-2 text-xs font-bold text-slate-400 uppercase tracking-wider">Included Stops</div>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1 rounded-full font-medium">🐒 Sigiriya</span>
+                                <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1 rounded-full font-medium">☕ Ella Hills</span>
+                                <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1 rounded-full font-medium">🧱 Galle Fort</span>
+                                <span class="bg-slate-100 text-slate-700 text-xs px-3 py-1 rounded-full font-medium">🗼 Colombo</span>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-2.5 mb-8">
+                            <li class="flex items-center gap-3 text-slate-700 text-sm">
+                                <span class="text-emerald-500 text-xs"><i class="fa-solid fa-circle-check"></i></span>
+                                First-class panoramic train tickets included
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-700 text-sm">
+                                <span class="text-emerald-500 text-xs"><i class="fa-solid fa-circle-check"></i></span>
+                                Dedicated premium passenger van for absolute room
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-700 text-sm">
+                                <span class="text-emerald-500 text-xs"><i class="fa-solid fa-circle-check"></i></span>
+                                VIP access tickets to all National Parks
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <button onclick="prefillPackage('14 Days', ['Sigiriya', 'Ella', 'Galle', 'Colombo'])" class="w-full bg-slate-950 text-white hover:bg-lotus hover:text-white font-bold py-4 rounded-2xl transition-all duration-300 flex items-center justify-center gap-2">
+                        <span>Book & Customize</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- OUR FLEET SECTION -->
+    <section id="fleet" class="py-24 bg-rose-50/40 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-jungle font-bold text-sm uppercase tracking-widest">Travel in Style</span>
+                <h2 class="text-3xl sm:text-5xl font-serif font-bold text-slate-900 mt-2 mb-4">Our Fleet & Guiding Standards</h2>
+                <p class="text-slate-600 text-lg">
+                    Whether you want to navigate rustic village pathways or glide down highways, we have the ideal clean, fully-serviced transport waiting for you.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Card 1: Tuk-Tuk -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border border-slate-100 flex flex-col">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1566838318109-a8607fa74c6d?auto=format&fit=crop&w=600&q=80" 
+                             alt="Sri Lankan Tuk Tuk" 
+                             class="w-full h-full object-cover">
+                        <span class="absolute top-4 right-4 bg-marigold text-slate-950 text-xs font-bold uppercase tracking-widest px-3 py-1.5 rounded-full shadow-md">
+                            Scenic Adventure
+                        </span>
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-2xl font-serif font-bold text-slate-900 mb-2">Heritage Tuk-Tuk</h3>
+                            <p class="text-slate-500 text-sm mb-6">Best for local excursions, country breezes, and authentic narrow-pathway island adventures.</p>
+                            
+                            <ul class="space-y-3 mb-8">
+                                <li class="flex items-center gap-3 text-slate-700 text-sm">
+                                    <span class="w-6 h-6 rounded-full bg-rose-50 flex items-center justify-center text-lotus text-xs"><i class="fa-solid fa-wind"></i></span>
+                                    Open Air Countryside Cool
+                                </li>
+                                <li class="flex items-center gap-3 text-slate-700 text-sm">
+                                    <span class="w-6 h-6 rounded-full bg-rose-50 flex items-center justify-center text-lotus text-xs"><i class="fa-solid fa-user-tie"></i></span>
+                                    English-Speaking Local Expert
+                                </li>
+                            </ul>
+                        </div>
+                        <button onclick="prefillTransport('Tuk-Tuk')" class="w-full bg-slate-100 hover:bg-lotus hover:text-white text-slate-800 font-bold py-3.5 rounded-2xl transition-all duration-300 flex items-center justify-center gap-2">
+                            <span>Choose & Plan</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 2: Premium Sedan -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border-2 border-lotus/20 relative flex flex-col">
+                    <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-gradient-to-r from-lotus to-rose-600 text-white text-[11px] font-extrabold tracking-widest px-4 py-1.5 rounded-full shadow-lg uppercase z-10">
+                        Most Popular
+                    </span>
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=600&q=80" 
+                             alt="Toyota Prius/Aqua" 
+                             class="w-full h-full object-cover">
+                        <span class="absolute top-4 right-4 bg-jungle text-white text-xs font-bold uppercase tracking-widest px-3 py-1.5 rounded-full shadow-md">
+                            Eco Luxury
+                        </span>
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-2xl font-serif font-bold text-slate-900 mb-2">Premium Sedan</h3>
+                            <p class="text-slate-500 text-sm mb-6">Perfect for couples and corporate travelers seeking whisper-quiet air-conditioned comfort.</p>
+                            
+                            <ul class="space-y-3 mb-8">
+                                <li class="flex items-center gap-3 text-slate-700 text-sm">
+                                    <span class="w-6 h-6 rounded-full bg-rose-50 flex items-center justify-center text-lotus text-xs"><i class="fa-solid fa-snowflake"></i></span>
+                                    High-End Climate Controlled Air-Conditioning
+                                </li>
+                                <li class="flex items-center gap-3 text-slate-700 text-sm">
+                                    <span class="w-6 h-6 rounded-full bg-rose-50 flex items-center justify-center text-lotus text-xs"><i class="fa-solid fa-user-tie"></i></span>
+                                    English-Speaking Driver / Certified Guide
+                                </li>
+                            </ul>
+                        </div>
+                        <button onclick="prefillTransport('Sedan')" class="w-full bg-gradient-to-r from-lotus to-rose-600 hover:from-rose-600 hover:to-lotus text-white font-bold py-3.5 rounded-2xl shadow-md hover:shadow-lg transition-all duration-300 flex items-center justify-center gap-2">
+                            <span>Choose & Plan</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 3: Passenger Van -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border border-slate-100 flex flex-col">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=600&q=80" 
+                             alt="Passenger Van" 
+                             class="w-full h-full object-cover">
+                        <span class="absolute top-4 right-4 bg-purple-600 text-white text-xs font-bold uppercase tracking-widest px-3 py-1.5 rounded-full shadow-md">
+                            Family & Group
+                        </span>
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-2xl font-serif font-bold text-slate-900 mb-2">Spacious Passenger Van</h3>
+                            <p class="text-slate-500 text-sm mb-6">Ideal for large families, group excursions, and travelers carrying heavy outdoor gear.</p>
+                            
+                            <ul class="space-y-3 mb-8">
+                                <li class="flex items-center gap-3 text-slate-700 text-sm">
+                                    <span class="w-6 h-6 rounded-full bg-rose-50 flex items-center justify-center text-lotus text-xs"><i class="fa-solid fa-snowflake"></i></span>
+                                    Dual Air-Conditioning & Adjustable Seats
+                                </li>
+                                <li class="flex items-center gap-3 text-slate-700 text-sm">
+                                    <span class="w-6 h-6 rounded-full bg-rose-50 flex items-center justify-center text-lotus text-xs"><i class="fa-solid fa-user-tie"></i></span>
+                                    Highly Experienced Safe Tourist Chauffeur
+                                </li>
+                            </ul>
+                        </div>
+                        <button onclick="prefillTransport('Van')" class="w-full bg-slate-100 hover:bg-lotus hover:text-white text-slate-800 font-bold py-3.5 rounded-2xl transition-all duration-300 flex items-center justify-center gap-2">
+                            <span>Choose & Plan</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE "PLAN YOUR TRIP" CUSTOMIZER -->
+    <section id="customizer" class="py-24 bg-gradient-to-tr from-jungle-dark to-slate-950 relative overflow-hidden">
+        <!-- Backdrop Graphic -->
+        <div class="absolute -top-40 -left-40 w-96 h-96 bg-lotus/25 rounded-full blur-[128px]"></div>
+        <div class="absolute -bottom-40 -right-40 w-96 h-96 bg-marigold/15 rounded-full blur-[128px]"></div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <div class="text-center mb-16">
+                <span class="text-marigold font-bold text-sm uppercase tracking-widest">Interactive Assistant</span>
+                <h2 class="text-3xl sm:text-5xl font-serif font-bold text-white mt-2 mb-4">Tailor-Made Trip Planner</h2>
+                <p class="text-slate-300 text-base max-w-xl mx-auto">
+                    Configure your dream path. Customize your duration, preferred transit system, luxury service tiers, and final destination stops.
+                </p>
+            </div>
+
+            <!-- Multi-Step Container -->
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden border border-white/10">
+                
+                <!-- Progress Header -->
+                <div class="bg-slate-50 border-b border-slate-100 px-6 py-6 sm:px-10">
+                    <div class="flex items-center justify-between">
+                        <!-- Left indicator -->
+                        <span id="step-indicator-text" class="text-xs font-bold text-lotus uppercase tracking-widest">Step 1 of 5</span>
+                        <span id="step-name" class="text-sm font-semibold text-slate-800">Trip Duration</span>
+                    </div>
+                    <!-- Bar -->
+                    <div class="w-full bg-slate-200 h-2.5 rounded-full mt-4 overflow-hidden">
+                        <div id="step-progress-bar" class="bg-gradient-to-r from-lotus to-marigold h-full w-1/5 transition-all duration-500 rounded-full"></div>
+                    </div>
+                </div>
+
+                <!-- Customizer Form Core -->
+                <form id="trip-customizer-form" onsubmit="handleFormSubmit(event)" class="p-6 sm:p-10 space-y-8">
+                    
+                    <!-- STEP 1: Trip Duration -->
+                    <div id="step-1" class="step-container space-y-6">
+                        <div class="text-center sm:text-left">
+                            <h3 class="text-xl sm:text-2xl font-serif font-bold text-slate-900 mb-2">How many days will you spend in Sri Lanka?</h3>
+                            <p class="text-slate-500 text-sm">Select one of our optimal segments or select a custom span.</p>
+                        </div>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                            <label class="relative border-2 border-slate-100 rounded-2xl p-4 flex flex-col items-center justify-center cursor-pointer hover:border-rose-100 hover:bg-rose-50/20 transition-all text-center group">
+                                <input type="radio" name="trip_duration" id="dur-1-7" value="1-7 Days" checked class="absolute top-3 right-3 accent-lotus w-4 h-4">
+                                <span class="text-2xl mb-1">⏱️</span>
+                                <span class="font-bold text-slate-800 text-sm sm:text-base">1-7 Days</span>
+                                <span class="text-[11px] text-slate-500 mt-1">Short Explorer</span>
+                            </label>
+                            <label class="relative border-2 border-slate-100 rounded-2xl p-4 flex flex-col items-center justify-center cursor-pointer hover:border-rose-100 hover:bg-rose-50/20 transition-all text-center group">
+                                <input type="radio" name="trip_duration" id="dur-11" value="11 Days" class="absolute top-3 right-3 accent-lotus w-4 h-4">
+                                <span class="text-2xl mb-1">🐘</span>
+                                <span class="font-bold text-slate-800 text-sm sm:text-base">11 Days</span>
+                                <span class="text-[11px] text-slate-500 mt-1">Culture & Coast</span>
+                            </label>
+                            <label class="relative border-2 border-slate-100 rounded-2xl p-4 flex flex-col items-center justify-center cursor-pointer hover:border-rose-100 hover:bg-rose-50/20 transition-all text-center group">
+                                <input type="radio" name="trip_duration" id="dur-14" value="14 Days" class="absolute top-3 right-3 accent-lotus w-4 h-4">
+                                <span class="text-2xl mb-1">🪷</span>
+                                <span class="font-bold text-slate-800 text-sm sm:text-base">14 Days</span>
+                                <span class="text-[11px] text-slate-500 mt-1">Complete Island</span>
+                            </label>
+                            <label class="relative border-2 border-slate-100 rounded-2xl p-4 flex flex-col items-center justify-center cursor-pointer hover:border-rose-100 hover:bg-rose-50/20 transition-all text-center group">
+                                <input type="radio" name="trip_duration" id="duration-custom-radio" value="Custom" class="absolute top-3 right-3 accent-lotus w-4 h-4">
+                                <span class="text-2xl mb-1">✨</span>
+                                <span class="font-bold text-slate-800 text-sm sm:text-base">Custom</span>
+                                <span class="text-[11px] text-slate-500 mt-1">Bespoke Duration</span>
+                            </label>
+                        </div>
+                        <div id="custom-duration-input-wrapper" class="hidden animate-fade-in">
+                            <label class="block text-sm font-semibold text-slate-700 mb-2">Specify Custom Days</label>
+                            <input type="number" id="custom-days" name="custom_days" min="1" max="120" placeholder="E.g., 25" class="w-full px-5 py-3.5 border border-slate-200 rounded-xl focus:ring-2 focus:ring-lotus focus:border-lotus outline-none transition-all">
+                        </div>
+                    </div>
+
+                    <!-- STEP 2: Choose Transport -->
+                    <div id="step-2" class="step-container hidden space-y-6">
+                        <div class="text-center sm:text-left">
+                            <h3 class="text-xl sm:text-2xl font-serif font-bold text-slate-900 mb-2">Select Your Travel Vehicle</h3>
+                            <p class="text-slate-500 text-sm">Pick the vehicles best aligned to your entourage and comfort standard.</p>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                            <!-- Tuk Tuk Option -->
+                            <label class="relative border-2 border-slate-100 rounded-3xl p-5 flex flex-col cursor-pointer hover:border-rose-100 hover:bg-rose-50/20 transition-all group">
+                                <input type="checkbox" name="transport_options" value="Tuk-Tuk" id="transport-tuktuk" class="absolute top-4 right-4 accent-lotus w-5 h-5 rounded">
+                                <div class="h-28 rounded-2xl overflow-hidden mb-4">
+                                    <img src="https://images.unsplash.com/photo-1566838318109-a8607fa74c6d?auto=format&fit=crop&w=300&q=80" alt="Tuk Tuk" class="w-full h-full object-cover">
+                                </div>
+                                <span class="font-bold text-slate-900">Adventure Tuk-Tuk</span>
+                                <span class="text-xs text-slate-500 mt-1">Open-air local experience</span>
+                            </label>
+                            <!-- Sedan Option -->
+                            <label class="relative border-2 border-slate-100 rounded-3xl p-5 flex flex-col cursor-pointer hover:border-rose-100 hover:bg-rose-50/20 transition-all group">
+                                <input type="checkbox" name="transport_options" value="Sedan Car" id="transport-sedan" class="absolute top-4 right-4 accent-lotus w-5 h-5 rounded" checked>
+                                <div class="h-28 rounded-2xl overflow-hidden mb-4">
+                                    <img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=300&q=80" alt="Premium Sedan" class="w-full h-full object-cover">
+                                </div>
+                                <span class="font-bold text-slate-900">Premium Sedan</span>
+                                <span class="text-xs text-slate-500 mt-1">Air-conditioned luxury</span>
+                            </label>
+                            <!-- Tour Van Option -->
+                            <label class="relative border-2 border-slate-100 rounded-3xl p-5 flex flex-col cursor-pointer hover:border-rose-100 hover:bg-rose-50/20 transition-all group">
+                                <input type="checkbox" name="transport_options" value="Tour Van" id="transport-van" class="absolute top-4 right-4 accent-lotus w-5 h-5 rounded">
+                                <div class="h-28 rounded-2xl overflow-hidden mb-4">
+                                    <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=300&q=80" alt="Tour Van" class="w-full h-full object-cover">
+                                </div>
+                                <span class="font-bold text-slate-900">Passenger Van</span>
+                                <span class="text-xs text-slate-500 mt-1">Maximum space for groups</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- STEP 3: Choose Service Level -->
+                    <div id="step-3" class="step-container hidden space-y-6">
+                        <div class="text-center sm:text-left">
+                            <h3 class="text-xl sm:text-2xl font-serif font-bold text-slate-900 mb-2">Choose Service Level</h3>
+                            <p class="text-slate-500 text-sm">We handle everything from plain transport logistics to complete luxury stays.</p>
+                        </div>
+                        <div class="space-y-4">
+                            <!-- Option 1 -->
+                            <label class="relative border-2 border-slate-100 rounded-2xl p-5 flex items-start gap-4 cursor-pointer hover:border-rose-100 hover:bg-rose-50/10 transition-all">
+                                <input type="radio" name="service_level" value="Transport Only" checked class="mt-1.5 accent-lotus w-5 h-5">
+                                <div>
+                                    <span class="block font-bold text-slate-900 text-base sm:text-lg">Transport & Driver/Guide Only</span>
+                                    <span class="block text-slate-500 text-sm mt-1">We supply your vehicle, fuel, and dedicated English-speaking driver. You book and coordinate your own accommodations.</span>
+                                </div>
+                            </label>
+                            <!-- Option 2 -->
+                            <label class="relative border-2 border-slate-100 rounded-2xl p-5 flex items-start gap-4 cursor-pointer hover:border-rose-100 hover:bg-rose-50/10 transition-all">
+                                <input type="radio" name="service_level" value="Transport + Hotels" class="mt-1.5 accent-lotus w-5 h-5">
+                                <div>
+                                    <span class="block font-bold text-slate-900 text-base sm:text-lg">Transport + Handpicked Hotels</span>
+                                    <span class="block text-slate-500 text-sm mt-1">Includes curated boutique hotels and modern standard stays along your customizable route, breakfast included.</span>
+                                </div>
+                            </label>
+                            <!-- Option 3 -->
+                            <label class="relative border-2 border-slate-100 rounded-2xl p-5 flex items-start gap-4 cursor-pointer hover:border-rose-100 hover:bg-rose-50/10 transition-all">
+                                <input type="radio" name="service_level" value="All-Inclusive: Transport + Hotels + Meals" class="mt-1.5 accent-lotus w-5 h-5">
+                                <div>
+                                    <span class="block font-bold text-slate-900 text-base sm:text-lg">All-Inclusive (Hotels, Transport & Gourmet Meals)</span>
+                                    <span class="block text-slate-500 text-sm mt-1">Complete luxury and piece of mind. All delicious authentic meals, entry passes to top attractions, and 5-star service included.</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- STEP 4: Select Destinations -->
+                    <div id="step-4" class="step-container hidden space-y-6">
+                        <div class="text-center sm:text-left">
+                            <h3 class="text-xl sm:text-2xl font-serif font-bold text-slate-900 mb-2">Select Your Destinations</h3>
+                            <p class="text-slate-500 text-sm">Check all the paradise stops you would like to map onto your custom itinerary.</p>
+                        </div>
+                        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+                            
+                            <!-- Colombo -->
+                            <label class="relative rounded-2xl overflow-hidden h-32 cursor-pointer shadow border border-slate-100 group">
+                                <input type="checkbox" name="destinations" id="dest-Colombo" value="Colombo" class="absolute top-3 right-3 z-20 accent-lotus w-5 h-5">
+                                <img src="https://images.unsplash.com/photo-1588598126715-46aa86fb9664?auto=format&fit=crop&w=300&q=80" alt="Colombo" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                                <div class="absolute inset-0 bg-slate-900/50 group-hover:bg-slate-900/40 transition-colors"></div>
+                                <span class="absolute bottom-3 left-3 z-10 text-white font-bold text-sm tracking-wide">Colombo</span>
+                            </label>
+
+                            <!-- Kandy -->
+                            <label class="relative rounded-2xl overflow-hidden h-32 cursor-pointer shadow border border-slate-100 group">
+                                <input type="checkbox" name="destinations" id="dest-Kandy" value="Kandy" class="absolute top-3 right-3 z-20 accent-lotus w-5 h-5">
+                                <img src="https://images.unsplash.com/photo-1578590400002-344cae92024d?auto=format&fit=crop&w=300&q=80" alt="Kandy" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                                <div class="absolute inset-0 bg-slate-900/50 group-hover:bg-slate-900/40 transition-colors"></div>
+                                <span class="absolute bottom-3 left-3 z-10 text-white font-bold text-sm tracking-wide">Kandy</span>
+                            </label>
+
+                            <!-- Sigiriya -->
+                            <label class="relative rounded-2xl overflow-hidden h-32 cursor-pointer shadow border border-slate-100 group">
+                                <input type="checkbox" name="destinations" id="dest-Sigiriya" value="Sigiriya" class="absolute top-3 right-3 z-20 accent-lotus w-5 h-5">
+                                <img src="https://images.unsplash.com/photo-1546708973-b339540b5162?auto=format&fit=crop&w=300&q=80" alt="Sigiriya" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                                <div class="absolute inset-0 bg-slate-900/50 group-hover:bg-slate-900/40 transition-colors"></div>
+                                <span class="absolute bottom-3 left-3 z-10 text-white font-bold text-sm tracking-wide">Sigiriya</span>
+                            </label>
+
+                            <!-- Nuwara Eliya -->
+                            <label class="relative rounded-2xl overflow-hidden h-32 cursor-pointer shadow border border-slate-100 group">
+                                <input type="checkbox" name="destinations" id="dest-Nuwara Eliya" value="Nuwara Eliya" class="absolute top-3 right-3 z-20 accent-lotus w-5 h-5">
+                                <img src="https://images.unsplash.com/photo-1543731068-7e0f5beff43a?auto=format&fit=crop&w=300&q=80" alt="Nuwara Eliya" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                                <div class="absolute inset-0 bg-slate-900/50 group-hover:bg-slate-900/40 transition-colors"></div>
+                                <span class="absolute bottom-3 left-3 z-10 text-white font-bold text-sm tracking-wide">Nuwara Eliya</span>
+                            </label>
+
+                            <!-- Ella -->
+                            <label class="relative rounded-2xl overflow-hidden h-32 cursor-pointer shadow border border-slate-100 group">
+                                <input type="checkbox" name="destinations" id="dest-Ella" value="Ella" class="absolute top-3 right-3 z-20 accent-lotus w-5 h-5">
+                                <img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=300&q=80" alt="Ella" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                                <div class="absolute inset-0 bg-slate-900/50 group-hover:bg-slate-900/40 transition-colors"></div>
+                                <span class="absolute bottom-3 left-3 z-10 text-white font-bold text-sm tracking-wide">Ella Hills</span>
+                            </label>
+
+                            <!-- Galle -->
+                            <label class="relative rounded-2xl overflow-hidden h-32 cursor-pointer shadow border border-slate-100 group">
+                                <input type="checkbox" name="destinations" id="dest-Galle" value="Galle" class="absolute top-3 right-3 z-20 accent-lotus w-5 h-5">
+                                <img src="https://images.unsplash.com/photo-1563889362-383b7afc4416?auto=format&fit=crop&w=300&q=80" alt="Galle" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                                <div class="absolute inset-0 bg-slate-900/50 group-hover:bg-slate-900/40 transition-colors"></div>
+                                <span class="absolute bottom-3 left-3 z-10 text-white font-bold text-sm tracking-wide">Galle Fort</span>
+                            </label>
+
+                            <!-- Yala National Park -->
+                            <label class="relative rounded-2xl overflow-hidden h-32 cursor-pointer shadow border border-slate-100 group">
+                                <input type="checkbox" name="destinations" id="dest-Yala National Park" value="Yala National Park" class="absolute top-3 right-3 z-20 accent-lotus w-5 h-5">
+                                <img src="https://images.unsplash.com/photo-1581888227599-779811939961?auto=format&fit=crop&w=300&q=80" alt="Yala" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                                <div class="absolute inset-0 bg-slate-900/50 group-hover:bg-slate-900/40 transition-colors"></div>
+                                <span class="absolute bottom-3 left-3 z-10 text-white font-bold text-sm tracking-wide">Yala Safari</span>
+                            </label>
+
+                            <!-- Mirissa Beach -->
+                            <label class="relative rounded-2xl overflow-hidden h-32 cursor-pointer shadow border border-slate-100 group">
+                                <input type="checkbox" name="destinations" id="dest-Mirissa" value="Mirissa" class="absolute top-3 right-3 z-20 accent-lotus w-5 h-5">
+                                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=300&q=80" alt="Mirissa" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                                <div class="absolute inset-0 bg-slate-900/50 group-hover:bg-slate-900/40 transition-colors"></div>
+                                <span class="absolute bottom-3 left-3 z-10 text-white font-bold text-sm tracking-wide">Mirissa Beach</span>
+                            </label>
+
+                        </div>
+                    </div>
+
+                    <!-- STEP 5: Contact Information -->
+                    <div id="step-5" class="step-container hidden space-y-6">
+                        <div class="text-center sm:text-left">
+                            <h3 class="text-xl sm:text-2xl font-serif font-bold text-slate-900 mb-2">Almost Done! Your Contact Info</h3>
+                            <p class="text-slate-500 text-sm">Where should our reservation coordinator reach out with your free complete itinerary?</p>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-semibold text-slate-700 mb-2">Your Full Name *</label>
+                                <input type="text" name="contact_name" required placeholder="E.g., Samantha Smith" class="w-full px-5 py-3.5 border border-slate-200 rounded-xl focus:ring-2 focus:ring-lotus focus:border-lotus outline-none transition-all">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-slate-700 mb-2">WhatsApp Number *</label>
+                                <input type="tel" name="contact_whatsapp" required placeholder="E.g., +44 7911 123456" class="w-full px-5 py-3.5 border border-slate-200 rounded-xl focus:ring-2 focus:ring-lotus focus:border-lotus outline-none transition-all">
+                            </div>
+                            <div class="md:col-span-2">
+                                <label class="block text-sm font-semibold text-slate-700 mb-2">Email Address *</label>
+                                <input type="email" name="contact_email" required placeholder="E.g., samantha@example.com" class="w-full px-5 py-3.5 border border-slate-200 rounded-xl focus:ring-2 focus:ring-lotus focus:border-lotus outline-none transition-all">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Navigation Controls inside the Form panel -->
+                    <div class="flex items-center justify-between pt-6 border-t border-slate-100">
+                        <button type="button" id="prev-btn" onclick="prevStep()" class="invisible px-6 py-3 border border-slate-200 text-slate-700 hover:text-slate-900 font-bold text-sm rounded-xl hover:bg-slate-50 transition-all flex items-center gap-2">
+                            <i class="fa-solid fa-arrow-left"></i> Previous
+                        </button>
+                        
+                        <button type="button" id="next-btn" onclick="nextStep()" class="px-6 py-3 bg-gradient-to-r from-lotus to-rose-600 text-white font-bold text-sm rounded-xl shadow-md shadow-rose-200 hover:shadow-lg transition-all flex items-center gap-2">
+                            Next Step <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                        <button type="submit" id="submit-btn" class="hidden px-8 py-3 bg-gradient-to-r from-emerald-600 to-jungle text-white font-bold text-sm rounded-xl shadow-md hover:shadow-lg transition-all flex items-center gap-2">
+                            Generate Free Quote <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </div>
+
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SUCCESS / INQUIRY SUMMARY MODAL -->
+    <div id="summary-modal" class="hidden fixed inset-0 z-50 overflow-y-auto bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-8 shadow-2xl relative transform scale-95 transition-all duration-300">
+            <!-- Close Button -->
+            <button onclick="closeModal()" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-slate-100 hover:bg-rose-50 hover:text-lotus text-slate-500 flex items-center justify-center transition-all">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <!-- Success Header -->
+            <div class="text-center mb-6">
+                <div class="w-16 h-16 bg-emerald-50 rounded-full flex items-center justify-center text-emerald-500 text-3xl mx-auto mb-4 animate-bounce">
+                    🪷
+                </div>
+                <h3 class="text-2xl font-serif font-bold text-slate-900">Request Form Received!</h3>
+                <p class="text-slate-500 text-sm mt-1">Our Sri Lankan travel coordinators are preparing your plan.</p>
+            </div>
+
+            <!-- Customizer Data Summary Card -->
+            <div class="bg-slate-50 rounded-2xl p-6 border border-slate-100 space-y-4 text-sm mb-6">
+                <h4 class="font-bold text-slate-800 uppercase tracking-wider text-xs border-b border-slate-200 pb-2 flex items-center gap-2">
+                    <i class="fa-solid fa-receipt text-lotus"></i> Your Custom Specifications
+                </h4>
+                
+                <div class="flex justify-between items-center">
+                    <span class="text-slate-500">Duration:</span>
+                    <span id="summary-duration" class="font-semibold text-slate-900">-</span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-slate-500">Selected Vehicle:</span>
+                    <span id="summary-transport" class="font-semibold text-slate-900">-</span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-slate-500">Service Tier:</span>
+                    <span id="summary-service" class="font-semibold text-slate-900">-</span>
+                </div>
+                <div class="flex justify-between items-start">
+                    <span class="text-slate-500 mt-0.5">Destinations:</span>
+                    <span id="summary-destinations" class="font-semibold text-slate-900 text-right max-w-[200px] block">-</span>
+                </div>
+                <div class="border-t border-slate-200 pt-3 mt-3">
+                    <div class="flex justify-between items-center mb-1">
+                        <span class="text-slate-500">Traveler Name:</span>
+                        <span id="summary-name" class="font-semibold text-slate-900">-</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-500">WhatsApp:</span>
+                        <span id="summary-whatsapp" class="font-semibold text-emerald-600">-</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- WhatsApp Direct Redirect CTA -->
+            <div class="space-y-3">
+                <a id="whatsapp-direct-link" href="#" target="_blank" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 rounded-xl shadow-lg flex items-center justify-center gap-2 transition-all">
+                    <i class="fab fa-whatsapp text-xl"></i>
+                    <span>Connect directly on WhatsApp</span>
+                </a>
+                <button onclick="closeModal()" class="w-full bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold py-3 rounded-xl text-sm transition-all">
+                    Close Summary
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="system-toast" class="hidden fixed bottom-6 left-1/2 -translate-x-1/2 bg-slate-900 text-white text-sm font-semibold px-6 py-3.5 rounded-full shadow-2xl z-50 items-center gap-2 transition-all duration-300">
+        <span id="toast-text">Success Message</span>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 text-slate-400 py-16 border-t border-white/5 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                
+                <!-- Col 1: About & Logo -->
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-8 h-8 rounded-full bg-lotus flex items-center justify-center text-white text-sm">
+                            🪷
+                        </div>
+                        <span class="text-lg font-bold tracking-wider text-white">SEVEN LOTUS</span>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Registered Sri Lankan Tour Operator offering bespoke travel experiences with certified guides and luxury vehicles.
+                    </p>
+                    <div class="flex space-x-4 pt-2">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 hover:bg-lotus hover:text-white flex items-center justify-center text-slate-400 transition-all"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 hover:bg-lotus hover:text-white flex items-center justify-center text-slate-400 transition-all"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 hover:bg-lotus hover:text-white flex items-center justify-center text-slate-400 transition-all"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Navigation Links -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-widest mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="hover:text-lotus transition-colors">Home Base</a></li>
+                        <li><a href="#packages" class="hover:text-lotus transition-colors">Tour Packages</a></li>
+                        <li><a href="#fleet" class="hover:text-lotus transition-colors">Our Fleet</a></li>
+                        <li><a href="#customizer" class="hover:text-lotus transition-colors">Interactive Planner</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Contact Info -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-widest mb-4">Head Office</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start gap-3">
+                            <span class="text-lotus mt-0.5"><i class="fa-solid fa-location-dot"></i></span>
+                            <span>Seven Lotus Travels (Pvt) Ltd,<br>Kandy Road, Kiribathgoda, Sri Lanka.</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="text-emerald-500"><i class="fab fa-whatsapp"></i></span>
+                            <a href="https://wa.me/94777123456" class="hover:text-emerald-400 transition-colors">+94 77 712 3456</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="text-marigold"><i class="fa-solid fa-envelope"></i></span>
+                            <a href="mailto:info@sevenlotustravels.com" class="hover:text-marigold transition-colors">info@sevenlotustravels.com</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: The Lotus Pledge -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-widest mb-4">The Lotus Pledge</h4>
+                    <p class="text-sm text-slate-400 leading-relaxed mb-4">
+                        We pledge custom reliability, zero hidden charges, and absolute flexibility on your customized Sri Lankan adventure.
+                    </p>
+                    <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs text-slate-300">
+                        🛡️ Gov. Registered: SLT-2026-PVT
+                    </span>
+                </div>
+
+            </div>
+
+            <!-- Copyright Line -->
+            <div class="pt-8 border-t border-white/5 text-center text-xs text-slate-600 flex flex-col sm:flex-row justify-between items-center gap-4">
+                <span>&copy; 2026 Seven Lotus Travels (Pvt) Ltd. All Rights Reserved.</span>
+                <span>Designed with ❤️ by Gemini Specialist</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE VANILLA JS SYSTEM -->
+    <script>
+        // MOBILE NAVIGATION UTILITY
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('menu-icon');
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+                icon.className = 'fa-solid fa-xmark text-2xl';
+            } else {
+                menu.classList.add('hidden');
+                icon.className = 'fa-solid fa-bars text-2xl';
+            }
+        }
+
+        // CUSTOM TRIP CUSTOMIZER MULTI-STEP LOGIC
+        let currentStepNum = 1;
+        const totalSteps = 5;
+
+        // Custom duration UI display toggle
+        const customDurationRadio = document.getElementById('duration-custom-radio');
+        const customDurationWrapper = document.getElementById('custom-duration-input-wrapper');
+        const durationRadios = document.getElementsByName('trip_duration');
+
+        durationRadios.forEach(radio => {
+            radio.addEventListener('change', () => {
+                if (customDurationRadio.checked) {
+                    customDurationWrapper.classList.remove('hidden');
+                } else {
+                    customDurationWrapper.classList.add('hidden');
+                }
+            });
+        });
+
+        // Update step titles dynamically on top bar
+        const stepNames = [
+            "Trip Duration",
+            "Vehicle Preference",
+            "Service Customization",
+            "Curated Destinations",
+            "Contact Details"
+        ];
+
+        function updateStepHeader() {
+            document.getElementById('step-indicator-text').innerText = `Step ${currentStepNum} of ${totalSteps}`;
+            document.getElementById('step-name').innerText = stepNames[currentStepNum - 1];
+            
+            const progressBar = document.getElementById('step-progress-bar');
+            progressBar.style.width = `${(currentStepNum / totalSteps) * 100}%`;
+        }
+
+        function showStep(step) {
+            document.querySelectorAll('.step-container').forEach(el => el.classList.add('hidden'));
+            document.getElementById(`step-${step}`).classList.remove('hidden');
+
+            const prevBtn = document.getElementById('prev-btn');
+            const nextBtn = document.getElementById('next-btn');
+            const submitBtn = document.getElementById('submit-btn');
+
+            // Previous Button control
+            if (step === 1) {
+                prevBtn.classList.add('invisible');
+            } else {
+                prevBtn.classList.remove('invisible');
+            }
+
+            // Next & Submit Buttons Control
+            if (step === totalSteps) {
+                nextBtn.classList.add('hidden');
+                submitBtn.classList.remove('hidden');
+            } else {
+                nextBtn.classList.remove('hidden');
+                submitBtn.classList.add('hidden');
+            }
+
+            updateStepHeader();
+        }
+
+        function nextStep() {
+            // Basic step verification
+            if (currentStepNum === 1) {
+                if (customDurationRadio.checked) {
+                    const customDaysVal = document.getElementById('custom-days').value;
+                    if (!customDaysVal || customDaysVal <= 0) {
+                        showToast("Please enter a valid number of days for custom duration.");
+                        return;
+                    }
+                }
+            }
+
+            if (currentStepNum === 2) {
+                // Ensure at least one vehicle check
+                const checkedVehicles = document.querySelectorAll('input[name="transport_options"]:checked');
+                if (checkedVehicles.length === 0) {
+                    showToast("Please select at least one vehicle preference.");
+                    return;
+                }
+            }
+
+            if (currentStepNum === 4) {
+                // Ensure at least one destination
+                const checkedDests = document.querySelectorAll('input[name="destinations"]:checked');
+                if (checkedDests.length === 0) {
+                    showToast("Please select at least one beautiful destination!");
+                    return;
+                }
+            }
+
+            if (currentStepNum < totalSteps) {
+                currentStepNum++;
+                showStep(currentStepNum);
+            }
+        }
+
+        function prevStep() {
+            if (currentStepNum > 1) {
+                currentStepNum--;
+                showStep(currentStepNum);
+            }
+        }
+
+        // INTERACTIVE INJECTOR: PREFILL THEMED PACKAGE & JUMP STEPS
+        function prefillPackage(duration, destinationsArray) {
+            // 1. Reset all destination checkboxes
+            document.querySelectorAll('input[name="destinations"]').forEach(checkbox => {
+                checkbox.checked = false;
+            });
+
+            // 2. Auto-select trip duration radio
+            document.querySelectorAll('input[name="trip_duration"]').forEach(radio => {
+                if (radio.value === duration) {
+                    radio.checked = true;
+                }
+            });
+            customDurationWrapper.classList.add('hidden');
+
+            // 3. Auto-check relevant destinations based on array
+            destinationsArray.forEach(dest => {
+                const checkbox = document.getElementById(`dest-${dest}`);
+                if (checkbox) {
+                    checkbox.checked = true;
+                }
+            });
+
+            // 4. Force state to Step 5 (Contact Phase) for seamless fast booking
+            currentStepNum = 5;
+            showStep(currentStepNum);
+
+            // 5. Scroll smoothly to Customizer container
+            document.getElementById('customizer').scrollIntoView({ behavior: 'smooth' });
+            showToast(`🚀 Loaded the ${duration} package preset! Please add contact info.`);
+        }
+
+        // Quick action: Autofill Sedan Car and jump directly to Step 3
+        function prefillTransport(vehicleType) {
+            // Uncheck all first
+            document.getElementById('transport-tuktuk').checked = false;
+            document.getElementById('transport-sedan').checked = false;
+            document.getElementById('transport-van').checked = false;
+
+            if (vehicleType === 'Tuk-Tuk') {
+                document.getElementById('transport-tuktuk').checked = true;
+            } else if (vehicleType === 'Sedan') {
+                document.getElementById('transport-sedan').checked = true;
+            } else if (vehicleType === 'Van') {
+                document.getElementById('transport-van').checked = true;
+            }
+
+            currentStepNum = 2;
+            showStep(currentStepNum);
+            
+            document.getElementById('customizer').scrollIntoView({ behavior: 'smooth' });
+            
+            setTimeout(() => {
+                nextStep();
+            }, 500);
+        }
+
+        // Toast notification system
+        function showToast(message) {
+            const toast = document.getElementById('system-toast');
+            document.getElementById('toast-text').innerText = message;
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+            
+            setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 4000);
+        }
+
+        // Handle Form Submission with Summary Modal Pop-Up
+        function handleFormSubmit(e) {
+            e.preventDefault();
+
+            // Extract values safely
+            let durationValue = document.querySelector('input[name="trip_duration"]:checked').value;
+            if (durationValue === 'Custom') {
+                durationValue = document.getElementById('custom-days').value + " Days (Custom)";
+            }
+
+            const checkedVehicles = Array.from(document.querySelectorAll('input[name="transport_options"]:checked')).map(v => v.value);
+            const serviceVal = document.querySelector('input[name="service_level"]:checked').value;
+            const checkedDests = Array.from(document.querySelectorAll('input[name="destinations"]:checked')).map(d => d.value);
+            
+            const contactName = document.getElementsByName('contact_name')[0].value;
+            const contactWhatsapp = document.getElementsByName('contact_whatsapp')[0].value;
+            const contactEmail = document.getElementsByName('contact_email')[0].value;
+
+            // Fill summary modal elements
+            document.getElementById('summary-duration').innerText = durationValue;
+            document.getElementById('summary-transport').innerText = checkedVehicles.join(', ');
+            document.getElementById('summary-service').innerText = serviceVal;
+            document.getElementById('summary-destinations').innerText = checkedDests.join(', ');
+            
+            document.getElementById('summary-name').innerText = contactName;
+            document.getElementById('summary-whatsapp').innerText = contactWhatsapp;
+
+            // Prepare a prefilled WhatsApp Message Link for direct contact redirection
+            const waBaseUrl = "https://wa.me/94777123456";
+            const messageString = `Hi Seven Lotus Travels! 🪷 I just customized a Sri Lanka itinerary: \n\n` +
+                                  `• Duration: ${durationValue}\n` +
+                                  `• Vehicles: ${checkedVehicles.join(', ')}\n` +
+                                  `• Service Type: ${serviceVal}\n` +
+                                  `• Destinations: ${checkedDests.join(', ')}\n\n` +
+                                  `My Name: ${contactName}\n` +
+                                  `Email: ${contactEmail}\n` +
+                                  `Contact: ${contactWhatsapp}\n\n` +
+                                  `Looking forward to coordinating!`;
+            
+            const encodedMessage = encodeURIComponent(messageString);
+            document.getElementById('whatsapp-direct-link').href = `${waBaseUrl}?text=${encodedMessage}`;
+
+            // Open the beautiful summary modal
+            const modal = document.getElementById('summary-modal');
+            modal.classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('summary-modal').classList.add('hidden');
+            // Reset to step 1
+            currentStepNum = 1;
+            document.getElementById('trip-customizer-form').reset();
+            customDurationWrapper.classList.add('hidden');
+            showStep(1);
+        }
+    </script>
+</body>
+</html>
